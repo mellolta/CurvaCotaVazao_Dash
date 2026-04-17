@@ -1,0 +1,25 @@
+# Ambiente Virtual (Python)
+.venv/
+venv/
+env/
+bin/
+lib64/
+
+# Cache do Python
+__pycache__/
+cache-directory/
+*.py[cod]
+*$py.class
+
+# Configurações sensíveis (IMPORTANTE)
+Historico.txt
+teste.py
+
+# Pastas de dados locais e backups
+csv/
+Bkp/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
