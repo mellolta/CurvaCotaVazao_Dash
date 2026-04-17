@@ -11,7 +11,7 @@ import funcoes as fc
 #* 1. CONFIGURAÇÃO DO APP E CACHE
 # =====================================================================
 app = dash.Dash(__name__, external_stylesheets=[dbc.themes.FLATLY])
-# server = app.server  # Adicione esta linha! É essencial para o deploy.
+server = app.server  # Adicione esta linha! É essencial para o deploy.
 app.title = "Análise do banco SQL das URs"
 
 # Configuração do Cache (estamos usando o sistema de arquivos local)
@@ -337,5 +337,5 @@ def update_dashboard(urs, cods, anos, meses):
 #* 6. EXECUÇÃO
 # =====================================================================
 if __name__ == '__main__':
-    app.run(debug=True)
-    # app.run(debug=False) # Mude para False ao publicar
+    # app.run(debug=True)
+    app.run(debug=False) # Mude para False ao publicar
